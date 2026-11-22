@@ -1,11 +1,11 @@
 {
-  "name": "Laurent Vicherd — LV A.I.Studio",
-  "short_name": "LV A.I.Studio",
+  "name": "Nuit Américaine",
+  "short_name": "Nuit Américaine",
   "lang": "fr",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#000000",
-  "theme_color": "#000000",
+  "background_color": "#101114",
+  "theme_color": "#101114",
   "icons": [
     { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" },
     { "src": "/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }
